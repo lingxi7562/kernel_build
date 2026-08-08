@@ -1,2 +1,0 @@
-Temporary test file created by Codex to verify GitHub write access.
-This file is intended to be deleted immediately after verification.
